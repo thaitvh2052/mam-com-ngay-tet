@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:,">
 <title>Mâm Cơm Ngày Tết — Bếp Tết ba miền</title>
-<meta name="description" content="Mâm cỗ Tết miền Nam, công thức ba miền, lịch cúng Tết Đinh Mùi 2027, thực đơn 30 ngày và gian bếp đồ khô ngày Tết.">
+<meta name="description" content="Mâm cơm Tết miền Nam, công thức ba miền, lịch cúng Tết Đinh Mùi 2027, thực đơn 30 ngày và gian bếp đồ khô ngày Tết.">
 <!-- Chỉ tấm banner miền Nam (miền mở đầu) và chữ tiêu đề được tải trước;
      mọi ảnh còn lại chờ khách lăn gần tới mới về. -->
 <link rel="preload" as="image" href="assets/banner-mam-goi-cuon.webp" media="(min-width:1081px)" fetchpriority="high">
@@ -2635,6 +2635,358 @@ main>section.shop-pad:first-child{margin-top:16px;padding-top:14px}
  .brand svg{width:min(272px,78vw)}
 }
 
+/* ===== Lời công bố canh lề phải =====
+   Chủ trang dặn canh cả hai: chữ trong khung công bố dồn sang lề
+   phải, và hình chân dung cùng số Zalo sát mép phải của khung.
+   Nội dung giữ nguyên từng chữ. Tiêu đề nép phải với đường chỉ vàng
+   chạy từ bên trái tới, ba chấm thoi cũng dồn phải; câu mở, câu chúc
+   và dòng giá thanh toán đều canh phải trong cột của mình. Chân dung
+   lấn ra gần sát viền vàng bên phải, số Zalo canh phải ngay dưới,
+   thẳng hàng với mép hình. Tranh gia đình bên trái và dòng bản quyền
+   dưới khung giữ nguyên như cũ. */
+.foot-notes .foot-disclosure h3{justify-content:flex-end;text-align:right;padding-right:28px}
+.foot-notes .foot-disclosure h3::after{display:none}
+.foot-disc-orn{justify-content:flex-end;margin-right:28px}
+.foot-notes .foot-disc-head .foot-disc-intro{margin:0 0 0 auto;text-align:right}
+.foot-notes .foot-disc-center .foot-disc-wish{margin-left:auto;margin-right:0;text-align:right}
+.foot-points{justify-items:end;padding-right:28px}
+.foot-points li{text-align:right}
+.foot-art.thai{justify-self:end;margin-right:10px}
+.foot-zalo{text-align:right}
+@media (max-width:760px){
+ .foot-notes .foot-disclosure h3{padding-right:18px}
+ .foot-disc-orn{margin-right:18px}
+ .foot-points{padding-right:18px}
+ .foot-art.thai{margin-right:8px}
+}
+
+/* Tranh gia đình rộng ra và vươn lên trên, lan qua phía chữ: phía
+   trái tranh rõ nét, càng sang phía chữ càng mờ dần rồi tan hẳn vào
+   nền đỏ trước khi chạm chữ, nên chữ canh phải vẫn đọc rõ trên nền
+   sạch. Chữ và chân dung đứng trên lớp tranh lan này. */
+.foot-art.nha{position:relative;z-index:0;margin-left:6px}
+.foot-art.nha img{width:330px;max-width:none;height:308px;object-position:center 72%;
+ -webkit-mask-image:linear-gradient(to right,#000 0,#000 52%,rgba(0,0,0,.55) 72%,transparent 96%),
+  linear-gradient(to bottom,transparent,rgba(0,0,0,.55) 5%,#000 13%,#000 87%,rgba(0,0,0,.55) 95%,transparent);
+ -webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,#000 0,#000 52%,rgba(0,0,0,.55) 72%,transparent 96%),
+  linear-gradient(to bottom,transparent,rgba(0,0,0,.55) 5%,#000 13%,#000 87%,rgba(0,0,0,.55) 95%,transparent);
+ mask-composite:intersect}
+.foot-disc-center{position:relative;z-index:1}
+.foot-art.thai{position:relative;z-index:1}
+@media (max-width:900px){
+ .foot-art.nha img{width:272px;height:262px}
+}
+@media (max-width:680px){
+ .foot-art.nha{justify-self:start;margin-left:2px}
+ .foot-art.nha img{width:212px;height:216px}
+}
+
+/* ===== Lời công bố thu nhỏ vừa khổ =====
+   Chủ trang dặn: tiêu đề có gạch nhỏ hai bên (thêm một gạch bên phải
+   cho đủ đôi), dòng giá tiền thanh toán canh giữa, còn hai câu mở đầu
+   "Tết đến, ai cũng bận rộn…" thu nhỏ bằng cỡ chữ câu chúc "Chúc bạn
+   và gia đình năm mới an vui…" và bỏ đậm. Chữ nhỏ lại thì cả khối
+   cũng thu nhỏ theo cho vừa: khung hẹp lại, tranh gia đình và chân
+   dung nhỏ theo cùng tỉ lệ, tranh vẫn lan mờ qua phía chữ như cũ. */
+.foot-notes{max-width:820px;padding-top:22px}
+.foot-disclosure{padding:16px 24px 14px}
+.foot-notes .foot-disclosure h3{gap:12px;padding-right:0;font-size:18px}
+.foot-notes .foot-disclosure h3::before{flex:0 0 42px;
+ background:linear-gradient(90deg,transparent,rgba(255,217,115,.85))}
+.foot-notes .foot-disclosure h3::after{display:block;content:"";flex:0 0 42px;height:1px;
+ background:linear-gradient(90deg,rgba(255,217,115,.85),transparent)}
+.foot-disc-orn{margin:6px 54px 10px 0}
+.foot-disc-head{grid-template-columns:150px minmax(0,1fr) 150px;gap:20px;padding-bottom:8px}
+.foot-art.nha img{width:272px;height:252px}
+.foot-art.thai img{height:172px}
+.foot-notes .foot-disc-head .foot-disc-intro{max-width:432px;
+ font-size:14px;font-weight:400;line-height:1.65}
+.foot-disc-intro span+span{margin-top:9px}
+.foot-notes .foot-disc-center .foot-disc-wish{max-width:432px;margin-top:11px;font-size:14px}
+.foot-points{justify-items:center;padding-right:0;margin-top:6px}
+.foot-points li{text-align:center}
+@media (max-width:900px){
+ .foot-disc-head{grid-template-columns:132px minmax(0,1fr) 132px;gap:18px}
+ .foot-art.nha img{width:240px;height:224px}
+ .foot-art.thai img{height:156px}
+}
+@media (max-width:760px){
+ .foot-disclosure{padding:14px 14px 12px}
+ .foot-notes .foot-disclosure h3{gap:8px;padding-right:0;font-size:14.5px}
+ .foot-notes .foot-disclosure h3::before,.foot-notes .foot-disclosure h3::after{flex-basis:16px}
+ .foot-disc-orn{margin-right:24px}
+ .foot-points{padding-right:0}
+}
+@media (max-width:680px){
+ .foot-art{max-width:150px}
+ .foot-art.nha img{width:188px;height:190px}
+ .foot-art.thai img{height:160px}
+}
+
+/* ===== Tiêu đề công bố và câu chúc canh giữa, Zalo trước số =====
+   Chủ trang dặn: dòng "Lời công bố của trang Mâm Cơm Ngày Tết" đưa
+   ra giữa khung (gạch vàng hai bên và ba chấm thoi dưới tiêu đề
+   cũng theo ra giữa), câu chúc "Chúc bạn và gia đình năm mới an
+   vui, sum vầy…" cũng canh giữa trong cột của mình, còn chữ Zalo
+   nằm trước số điện thoại trên cùng một dòng dưới chân dung. Hai
+   câu mở đầu vẫn canh phải, tranh gia đình, chân dung và dòng giá
+   tiền canh giữa giữ nguyên như cũ. */
+.foot-notes .foot-disclosure h3{justify-content:center;text-align:center}
+.foot-disc-orn{justify-content:center;margin-right:0}
+.foot-notes .foot-disc-center .foot-disc-wish{margin-left:auto;margin-right:auto;text-align:center}
+.foot-zalo{display:flex;align-items:baseline;justify-content:flex-end;gap:5px;
+ width:max-content;max-width:none;margin-left:auto;white-space:nowrap}
+.foot-zalo span{display:inline;font-size:13px}
+.foot-zalo b{display:inline;font-size:15.5px;letter-spacing:.02em}
+@media (max-width:760px){
+ .foot-disc-orn{margin-right:0}
+}
+
+/* ===== Hết khoảng trống dưới tiêu đề công bố =====
+   Chủ trang thấy dưới dòng "Lời công bố của trang Mâm Cơm Ngày Tết"
+   còn một khoảng trống: tranh gia đình cao hơn cột chữ mà chữ lại
+   canh theo mép dưới nên câu "Tết đến, ai cũng bận rộn…" bị đẩy
+   xuống thấp. Nay tranh gia đình thu nhỏ lại, cả ba cột canh theo
+   mép trên và hàng nội dung kéo lên sát ba chấm thoi, nên đầu tranh,
+   dòng chữ đầu và đầu chân dung ngang hàng nhau, không còn khoảng
+   trống; tranh vẫn lan mờ qua phía chữ như cũ. */
+.foot-disc-orn{margin-bottom:4px}
+.foot-disc-head{align-items:start;margin-top:0;padding-bottom:4px}
+.foot-disc-center{align-self:start}
+.foot-art.nha img{width:220px;height:204px}
+@media (max-width:900px){
+ .foot-art.nha img{width:200px;height:186px}
+}
+@media (max-width:680px){
+ .foot-art.nha{padding-top:0}
+ .foot-art.nha img{width:172px;height:174px}
+}
+
+/* ===== Thanh tìm kiếm dính theo menu =====
+   Chủ trang dặn: kéo xuống qua ô tìm kiếm trong Gian bếp thì ô ấy
+   không trôi mất nữa mà dính lại ngay dưới thanh menu chính, xếp
+   đúng thứ tự trong hình anh gửi — menu trên cùng, thanh nhóm hàng
+   vàng mờ ở giữa, rồi tới thanh tìm kiếm kèm ô Sắp xếp — và ở lại
+   suốt quãng xem món. Thanh nhóm hàng chưa hiện hay đã tắt (kéo lên
+   đầu mục, kéo hết món tới chân trang) thì thanh tìm kiếm trượt lên
+   dính sát menu, không chừa khe trống; mã ở cuối trang bật tắt lớp
+   cat-on cùng nhịp với thanh nhóm hàng và đo chiều cao thật của nó
+   ghi vào --cat-h, nên đổi cỡ máy thanh vẫn neo đúng chỗ. Sau lưng
+   hai ô là một tấm đỏ cùng tông tấm mục, hoa văn sóng nước chìm,
+   để hàng hóa chạy phía dưới không lộ qua khe giữa hai ô; tấm này
+   lấn vào khoảng trống sẵn có quanh thanh nên vị trí hai ô trên máy
+   tính giữ nguyên như cũ, dáng viên thuốc cũng nguyên. Điện thoại
+   thì khác: thanh chiếm chỗ nên thu gọn thành một hàng duy nhất —
+   ô tìm kiếm và ô Sắp xếp đứng cạnh nhau, dáng vuông bo góc nhẹ
+   thay vì viên thuốc tròn hẳn, chiều cao gọn lại để phần màn hình
+   còn lại dành cho món hàng. */
+.shop-tools{position:sticky;z-index:54;
+ top:calc(var(--header-h,118px) + 8px);
+ margin:-4px -8px -2px;padding:8px;border-radius:22px;
+ background-color:#9C0C24;
+ background-image:var(--wave-soft),linear-gradient(180deg,#A80D27,#9C0C24);
+ background-size:64px 32px,100% 100%;
+ box-shadow:0 14px 28px rgba(94,7,21,.28);
+ transition:top .32s ease}
+html.cat-on .shop-tools{top:calc(var(--header-h,118px) + var(--cat-h,54px) + 16px)}
+#shopResults{scroll-margin-top:calc(var(--header-h,118px) + var(--cat-h,54px) + 96px)}
+@media (prefers-reduced-motion:reduce){.shop-tools{transition:none}}
+@media (max-width:640px){
+ .shop-tools{flex-wrap:nowrap;gap:8px;margin:-2px -6px 0;padding:6px;border-radius:14px}
+ .shop-tools .search{flex:1 1 0;min-width:0;border-radius:10px}
+ .shop-tools .search input{padding:10px}
+ .shop-tools .search .go{padding:0 14px;min-height:44px}
+ .shop-tools .shop-sort{width:auto;flex:0 1 146px;min-width:0;justify-content:flex-start;
+  gap:6px;padding:3px 4px 3px 10px;border-radius:10px;font-size:12.5px}
+ .shop-tools .shop-sort span{white-space:nowrap}
+ .shop-tools .shop-sort select{flex:1 1 auto;min-width:0;border-radius:8px;
+  padding:7px 6px;font-size:13px;min-height:38px;text-overflow:ellipsis}
+}
+
+/* ===== Thanh menu luôn hiện đầy đủ =====
+   Chủ trang xem lại và dặn: thanh menu bị mất khi kéo xuống — vậy
+   bỏ hẳn kiểu thu gọn thành một nút Menu. Hàng menu chính (Hôm nay,
+   Lịch Tết, Mâm cỗ, Thực đơn 30 ngày, Công thức, Lời chúc Tết,
+   Gian bếp, Món đã lưu, Chợ Tết) cùng nút Giỏ đi chợ luôn trải đủ
+   trên thanh dính ở đầu trang, kéo xuống tới đâu cũng thấy và bấm
+   được ngay, không phải bấm mở thêm một nút nào nữa. Thanh nhóm
+   hàng và thanh tìm kiếm trong Gian bếp vẫn dính ngay dưới thanh
+   menu này như đã dặn trước. */
+
+/* ===== Nút Menu nổi chạy theo thanh trượt ở mép phải =====
+   Chủ trang dặn rõ lại: thanh menu chính và thanh tìm kiếm dính
+   theo menu giữ nguyên như cũ, không thu gọn mất tiêu nữa; riêng
+   nút Menu thì làm thêm một nút nhỏ phía bên phải, khi kéo trang
+   nút chạy dọc theo thanh trượt (kéo xuống tới đâu nút trượt xuống
+   theo tới đó, kéo ngược lên nút chạy lên theo) chứ không gắn chết
+   một chỗ trên thanh menu. Bấm vào nút, các mục (Lịch Tết, Mâm cỗ,
+   Thực đơn 30 ngày, Công thức, Lời chúc Tết…) xổ ra thành một tấm
+   nhỏ ngay cạnh nút cho gọn, bấm chọn một mục hay bấm ra ngoài là
+   tấm tự khép. Nút hiện sẵn ở mép phải ngay dưới thanh menu, kéo
+   trang tới đâu nút chạy theo thanh trượt tới đó. */
+#floatMenuBtn{position:fixed;right:10px;top:170px;z-index:122;
+ display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;
+ border:1.5px solid rgba(255,217,115,.95);border-radius:999px;
+ background:linear-gradient(180deg,#FFE27A,var(--gold2) 60%,#E79A00);
+ color:#7A091D;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;
+ box-shadow:0 3px 0 #9A6800,0 10px 22px rgba(112,14,32,.45);
+ transition:transform .25s ease}
+#floatMenuBtn:active{transform:translateY(1px);box-shadow:0 2px 0 #9A6800}
+#floatMenuBtn:focus-visible{outline:2px solid #FFE27A;outline-offset:3px}
+/* Chủ trang xem tấm menu rồi dặn tiếp: màu của tấm đổi sang vàng lợt
+   giống ô Giỏ đi chợ, đồng bộ với menu ở trên, thay cho nền đỏ trong
+   mờ trước đó; dưới nút Giỏ đi chợ có ô tìm kiếm, gõ tới đâu món lọc
+   chạy theo tới đó. Vì vậy nền tấm giờ mượn đúng dải kem vàng lợt
+   trong lòng ô Giỏ đi chợ (#FFF8E2 → #FBE7B9 → #F5D99B), phủ gần đặc
+   nhưng còn trong nhẹ một chút kèm mờ phía sau, viền chuyển sang chỉ
+   vàng sẫm như đường chỉ trong ô giỏ để tấm vẫn tách khỏi nền đỏ của
+   trang; các nút vàng giữ nguyên như thẻ menu ở trên. Ô tìm kiếm nằm
+   cuối tấm, ngay dưới Giỏ đi chợ, nền kem gần đặc để chữ gõ vào rõ
+   hẳn. Tấm cao hơn màn hình (máy thấp, bàn phím mở) thì tự cuộn
+   trong lòng tấm chứ không tràn khỏi màn hình. */
+.float-menu-panel{position:fixed;right:109px;top:170px;z-index:121;
+ width:min(232px,74vw);display:none;flex-direction:column;gap:6px;
+ padding:10px;border-radius:16px;
+ background:linear-gradient(180deg,rgba(255,248,226,.90),rgba(251,231,185,.88) 58%,rgba(245,217,155,.86));
+ -webkit-backdrop-filter:blur(4px) saturate(1.1);
+ backdrop-filter:blur(4px) saturate(1.1);
+ border:1.5px solid rgba(185,131,42,.80);
+ box-shadow:0 18px 36px rgba(122,53,0,.38);
+ max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;
+ scrollbar-width:none}
+.float-menu-panel::-webkit-scrollbar{display:none}
+.float-menu-panel.open{display:flex;animation:floatMenuIn .2s ease}
+@keyframes floatMenuIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.float-menu-panel button{display:flex;align-items:center;justify-content:center;
+ min-height:40px;padding:6px 12px;border:1.5px solid rgba(255,217,115,.9);
+ border-radius:999px;
+ background:linear-gradient(180deg,rgba(255,226,122,.93),rgba(255,199,44,.90) 60%,rgba(231,154,0,.90));
+ color:#7A091D;font:inherit;font-size:14px;font-weight:800;cursor:pointer;
+ box-shadow:0 2px 0 rgba(154,104,0,.9)}
+.float-menu-panel button.on{background:linear-gradient(180deg,rgba(224,26,43,.92),rgba(168,13,39,.92));
+ color:#FFE09A}
+.float-menu-panel button:focus-visible{outline:2px solid #FFE27A;outline-offset:2px}
+.float-menu-search{display:flex;align-items:center;gap:7px;min-height:42px;
+ padding:0 13px;border:1.5px solid rgba(255,217,115,.95);border-radius:999px;
+ background:rgba(255,252,244,.95);box-shadow:0 2px 0 rgba(154,104,0,.85);cursor:text}
+.float-menu-search svg{flex:none}
+.float-menu-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;
+ font:inherit;font-size:16px;font-weight:700;color:#7A091D;padding:0}
+.float-menu-search input::placeholder{color:rgba(122,9,29,.55);font-weight:600}
+.float-menu-search:focus-within{outline:2px solid #FFE27A;outline-offset:2px}
+@media (max-width:640px){
+ #floatMenuBtn{right:8px;height:36px;padding:0 12px;font-size:13px}
+ .float-menu-panel{right:101px;width:min(214px,62vw);padding:8px}
+ .float-menu-panel button{min-height:38px;font-size:13.5px}
+ .float-menu-search{min-height:40px;padding:0 11px}
+}
+@media (prefers-reduced-motion:reduce){
+ #floatMenuBtn{transition:none}
+ .float-menu-panel.open{animation:none}
+}
+
+/* ===== Công bố tiếp thị liên kết Shopee =====
+   Chủ trang dặn thêm dòng "Đây là trang tiếp thị liên kết
+   (affiliate) với sàn Shopee." nằm ngay trên câu giá tiền anh chị
+   mua hàng, canh giữa như câu ấy, để công bố rõ cho người xem biết.
+   Hai dòng đứng sát nhau thành một khối, không vạch ngăn ở giữa. */
+.foot-points li{text-align:center}
+.foot-points li+li{margin-top:3px;padding-top:0;border-top:none}
+
+/* ===== Nút menu đồng bộ kiểu ô "Giỏ đi chợ" =====
+   Chủ trang gửi hình ô Giỏ đi chợ và dặn mấy nút trên thanh menu
+   (Hôm nay, Lịch Tết, Mâm cỗ…) làm dạng kiểu như vậy cho đồng bộ
+   với trang, thay cho thẻ vàng tai tròn chấm thoi trước đây. Vì vậy
+   mọi nút menu — hàng chính trên đầu trang, hàng chọn miền ngay
+   trên nó, hàng menu chân trang, nút Menu nổi bên hông và các mục
+   trong tấm menu xổ ra — nay đều là một tấm bảng kem vàng khuyết
+   bốn góc, viền vàng, một đường chỉ vàng mỏng chạy vòng trong,
+   chữ đỏ sẫm, mượn đúng bộ màu và cách dựng của ô Giỏ đi chợ
+   (.cart-btn). Mục đang xem đổi sang tấm bảng đỏ viền vàng, chữ
+   vàng, vẫn cùng một dáng bảng nên nhìn lướt là biết đang ở đâu.
+   Ô tìm kiếm cuối tấm menu bên hông cũng theo dáng bảng ấy.
+   Riêng nền tấm menu bên hông chủ trang dặn trong suốt hơn nữa:
+   dải kem vàng lợt hạ xuống còn khoảng một nửa độ đặc, mờ nhẹ
+   phía sau, để thấy rõ chữ và món hàng chạy bên dưới; các nút
+   trong tấm vẫn đặc như tấm bảng nên chữ bấm đọc rõ như thường. */
+nav{gap:5px}
+.foot-menu{gap:7px 5px}
+nav button,.rs-track button,.float-menu-panel button,#floatMenuBtn{
+ --notch-menu:polygon(11px 0,calc(100% - 11px) 0,calc(100% - 4px) 4px,100% 11px,100% calc(100% - 11px),calc(100% - 4px) calc(100% - 4px),calc(100% - 11px) 100%,11px 100%,4px calc(100% - 4px),0 calc(100% - 11px),0 11px,4px 4px);
+ position:relative;border:0;border-image:none;border-radius:0;box-shadow:none;
+ background:linear-gradient(180deg,#E9C169,#C98F2E 55%,#E3B95C);
+ clip-path:var(--notch-menu);filter:drop-shadow(0 4px 6px rgba(122,53,0,.30));
+ color:#7A091D;font-weight:800;letter-spacing:-.01em;text-shadow:none;
+ transition:filter .15s ease,transform .15s ease}
+nav button{padding:0 15px}
+.rs-track button{padding:0 10px}
+.float-menu-panel button{padding:6px 14px}
+#floatMenuBtn{position:fixed;padding:0 15px}
+nav button::before,.rs-track button::before,.float-menu-panel button::before,#floatMenuBtn::before{
+ content:"";position:absolute;inset:2px;z-index:-1;
+ background:linear-gradient(180deg,#FFF8E2,#FBE7B9 58%,#F5D99B);clip-path:var(--notch-menu)}
+nav button::after,.rs-track button::after,.float-menu-panel button::after,#floatMenuBtn::after{
+ content:"";position:absolute;inset:5px;z-index:-1;
+ border:1px solid rgba(185,131,42,.75);clip-path:var(--notch-menu)}
+nav button:hover,.rs-track button:hover,.float-menu-panel button:hover,#floatMenuBtn:hover{
+ filter:brightness(1.04) drop-shadow(0 5px 8px rgba(122,53,0,.36));transform:translateY(-1px)}
+nav button:active,.rs-track button:active,.float-menu-panel button:active,#floatMenuBtn:active{
+ transform:translateY(1px);box-shadow:none}
+/* mục đang xem: tấm bảng đỏ cùng dáng, viền và chỉ trong vàng, chữ vàng */
+nav button.on,.rs-track button.on,.float-menu-panel button.on{
+ background:linear-gradient(180deg,#E9B94E,#C98F2E 55%,#E3B95C);color:#FFE09A;
+ text-shadow:0 1px 2px rgba(94,6,20,.65);
+ filter:drop-shadow(0 4px 7px rgba(94,6,20,.45))}
+nav button.on::before,.rs-track button.on::before,.float-menu-panel button.on::before{
+ background:linear-gradient(180deg,#E01A2B,#B80E28 58%,#9E0B24)}
+nav button.on::after,.rs-track button.on::after,.float-menu-panel button.on::after{
+ border-color:rgba(255,217,115,.85)}
+/* viền chọn bằng bàn phím: clip-path cắt mất outline, thay bằng chỉ
+   trong đậm lên kèm quầng vàng quanh tấm bảng, như ô Giỏ đi chợ */
+nav button:focus-visible,.rs-track button:focus-visible,
+.float-menu-panel button:focus-visible,#floatMenuBtn:focus-visible{outline:none;
+ filter:drop-shadow(0 0 3px #FFE27A) drop-shadow(0 0 7px rgba(255,226,122,.8))}
+nav button:focus-visible::after,.rs-track button:focus-visible::after,
+.float-menu-panel button:focus-visible::after,#floatMenuBtn:focus-visible::after{
+ inset:4px;border:2px solid #7A091D}
+nav button.on:focus-visible::after,.rs-track button.on:focus-visible::after,
+.float-menu-panel button.on:focus-visible::after{border-color:#FFE27A}
+/* nền tấm menu bên hông trong suốt hơn nữa, thấy món bên dưới rõ hơn */
+.float-menu-panel{
+ background:linear-gradient(180deg,rgba(255,248,226,.52),rgba(251,231,185,.48) 58%,rgba(245,217,155,.45));
+ -webkit-backdrop-filter:blur(3px) saturate(1.1);
+ backdrop-filter:blur(3px) saturate(1.1);
+ border-color:rgba(185,131,42,.55);
+ box-shadow:0 18px 36px rgba(122,53,0,.30)}
+/* ô tìm kiếm cuối tấm menu theo cùng dáng tấm bảng kem vàng */
+.float-menu-search{position:relative;border:0;border-radius:0;box-shadow:none;
+ padding:0 15px;clip-path:var(--notch-menu,polygon(11px 0,calc(100% - 11px) 0,calc(100% - 4px) 4px,100% 11px,100% calc(100% - 11px),calc(100% - 4px) calc(100% - 4px),calc(100% - 11px) 100%,11px 100%,4px calc(100% - 4px),0 calc(100% - 11px),0 11px,4px 4px));
+ background:linear-gradient(180deg,#E9C169,#C98F2E 55%,#E3B95C);
+ filter:drop-shadow(0 4px 6px rgba(122,53,0,.30))}
+.float-menu-search::before{content:"";position:absolute;inset:2px;z-index:0;
+ background:linear-gradient(180deg,#FFFDF4,#FFF6DE 58%,#FBEECB);
+ clip-path:polygon(11px 0,calc(100% - 11px) 0,calc(100% - 4px) 4px,100% 11px,100% calc(100% - 11px),calc(100% - 4px) calc(100% - 4px),calc(100% - 11px) 100%,11px 100%,4px calc(100% - 4px),0 calc(100% - 11px),0 11px,4px 4px)}
+.float-menu-search::after{content:"";position:absolute;inset:5px;z-index:0;pointer-events:none;
+ border:1px solid rgba(185,131,42,.75);
+ clip-path:polygon(11px 0,calc(100% - 11px) 0,calc(100% - 4px) 4px,100% 11px,100% calc(100% - 11px),calc(100% - 4px) calc(100% - 4px),calc(100% - 11px) 100%,11px 100%,4px calc(100% - 4px),0 calc(100% - 11px),0 11px,4px 4px)}
+.float-menu-search svg,.float-menu-search input{position:relative;z-index:1}
+.float-menu-search:focus-within{outline:none;
+ filter:drop-shadow(0 0 3px #FFE27A) drop-shadow(0 0 7px rgba(255,226,122,.8))}
+.float-menu-search:focus-within::after{inset:4px;border:2px solid #7A091D}
+@media (max-width:1250px){
+ nav button{padding:0 13px}
+}
+@media (max-width:560px){
+ nav button{padding:0 13px}
+ #floatMenuBtn{padding:0 13px}
+ .float-menu-panel button{padding:6px 12px}
+ .float-menu-search{padding:0 13px}
+}
+@media (prefers-reduced-motion:reduce){
+ nav button,.rs-track button,.float-menu-panel button,#floatMenuBtn{transition:none}
+ nav button:hover,.rs-track button:hover,.float-menu-panel button:hover,#floatMenuBtn:hover{transform:none}
+}
 </style>
 </head>
 <body>
@@ -2676,12 +3028,13 @@ main>section.shop-pad:first-child{margin-top:16px;padding-top:14px}
               <figure class="foot-art nha"><img src="assets/tet-gia-dinh-sum-vay.webp" alt="Tranh vẽ cả nhà ba thế hệ quây quần bên mâm cơm Tết có bánh tét, nồi thịt kho, mâm ngũ quả và bình mai vàng" loading="lazy" decoding="async" width="640" height="1280"></figure>
               <div class="foot-disc-center">
                 <p class="foot-disc-intro"><span>Tết đến, ai cũng bận rộn nên không phải lúc nào cũng có thời gian ra chợ. Thái lập trang web Bếp Tết Ba Miền, chọn sẵn những món ngon và đồ dùng ngày Tết để anh chị tiện mua sắm.</span><span>Mỗi đơn hàng là một chút lộc xuân (hoa hồng), tiếp thêm động lực cho Thái duy trì trang web. Trân trọng cảm ơn!</span></p>
-                <p class="foot-disc-wish">Chúc bạn và gia đình năm mới an vui, sum vầy bên mâm cơm đậm vị Tết ba miền.</p>
+                <p class="foot-disc-wish">Chúc bạn và gia đình năm mới an vui,<br>sum vầy bên mâm cơm đậm vị Tết ba miền.</p>
               </div>
               <figure class="foot-art thai"><img src="assets/chan-dung-thai.webp" alt="Chân dung màu nước của Thái, người lập trang Mâm Cơm Ngày Tết" loading="lazy" decoding="async" width="640" height="855"><figcaption class="foot-zalo"><span>Zalo:</span><b>0949 410 676</b></figcaption></figure>
             </div>
             <div class="foot-points">
               <ul class="foot-col">
+                <li>Đây là trang tiếp thị liên kết (affiliate) với sàn Shopee.</li>
                 <li>Giá tiền anh chị mua hàng trên trang này thanh toán trực tiếp cho Shopee, ngoài ra <strong>không trả gì thêm</strong>.</li>
               </ul>
             </div>
@@ -2698,6 +3051,11 @@ main>section.shop-pad:first-child{margin-top:16px;padding-top:14px}
 <button id="toTop" type="button" aria-label="Trượt về đầu trang" title="Về đầu trang">
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7A091D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V6M5.5 11.5 12 5l6.5 6.5"/></svg>
 </button>
+<button id="floatMenuBtn" type="button" aria-expanded="false" aria-controls="floatMenuPanel" aria-label="Mở menu nhanh">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  Menu
+</button>
+<div class="float-menu-panel" id="floatMenuPanel" role="menu" aria-label="Menu nhanh"></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <div id="tip" role="tooltip" aria-hidden="true"></div>
 <script>
@@ -8958,16 +9316,19 @@ function regionSwitchHTML(){
    chỉ giữ một hàng chọn miền trên thanh menu dính ở trên như cũ — để
    thêm nút miền ngay trong mục thì cuộn trang lên xuống là hàng nút ấy
    trôi mất, bất tiện. Thay vào đó, chữ trên băng rôn gọi thẳng tên
-   miền đang chọn: bấm Miền Nam trên menu thì băng rôn là "Mâm cỗ Tết
-   miền Nam", bấm Miền Trung thì là "Mâm cỗ Tết miền Trung", miền Bắc
-   cũng vậy, và loạt mâm cùng món trải ngay bên dưới là của đúng miền
-   đó. Nhãn ngắn "Miền Nam · 6 mâm" bỏ luôn cho gọn vì băng rôn đã nói
-   rõ miền nào rồi. */
+   miền đang chọn: bấm Miền Nam trên menu thì băng rôn là "Mâm cơm Tết
+   miền Nam" — người miền Nam gọi là mâm cơm, người miền Bắc mới gọi
+   là mâm cỗ, chủ trang dặn sửa đúng cách gọi của từng miền — bấm
+   Miền Trung thì là "Mâm cỗ Tết miền Trung", miền Bắc cũng vậy, và
+   loạt mâm cùng món trải ngay bên dưới là của đúng miền đó. Nhãn
+   ngắn "Miền Nam · 6 mâm" bỏ luôn cho gọn vì băng rôn đã nói rõ miền
+   nào rồi. */
 function mamCoSection(){
   var r = REGIONS3.indexOf(state.trayRegion)>=0 ? state.trayRegion : "Miền Nam";
   state.trayRegion = r;
   return '<section class="sec-soft" id="mamCo">'
-    + redBar("Mâm cỗ Tết "+r.replace("Miền","miền"),"")
+    + redBar((r==="Miền Nam" ? "Mâm cơm Tết miền Nam"
+      : "Mâm cỗ Tết "+r.replace("Miền","miền")),"")
     + regionTrayBlock(999) + '</section>';
 }
 /* Món chay không phải một miền, nên nó không đứng trong hàng chọn miền
@@ -9018,7 +9379,7 @@ function lineIcon(kind){
   return '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFD873" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(paths[kind]||paths.bowl)+'</svg>';
 }
 var BANNERS = {
- "Miền Nam":["banner-mam-goi-cuon",1920,803,"Mâm cỗ Tết miền Nam bày trên bàn gỗ, bên bình mai vàng tươi sứ xanh trắng và lồng đèn đỏ: tô canh khổ qua nhồi thịt ngay giữa mâm, dĩa thịt kho hột vịt ngay trước tô canh, dĩa bánh tét cắt khoanh, dĩa gỏi cuốn tôm thịt, gỏi ngó sen, xôi gấc, chả lụa, lạp xưởng, dưa món, củ kiệu và dưa hấu"],
+ "Miền Nam":["banner-mam-goi-cuon",1920,803,"Mâm cơm Tết miền Nam bày trên bàn gỗ, bên bình mai vàng tươi sứ xanh trắng và lồng đèn đỏ: tô canh khổ qua nhồi thịt ngay giữa mâm, dĩa thịt kho hột vịt ngay trước tô canh, dĩa bánh tét cắt khoanh, dĩa gỏi cuốn tôm thịt, gỏi ngó sen, xôi gấc, chả lụa, lạp xưởng, dưa món, củ kiệu và dưa hấu"],
  "Miền Trung":["banner-mam-trung",1920,800,"Mâm cỗ Tết miền Trung bày trên bàn gỗ, bên bình hoàng mai vàng tươi sứ xanh trắng và lồng đèn đỏ: tô canh khổ qua dồn thịt ngay giữa mâm, dĩa thịt ngâm nước mắm trong veo, bánh tét xứ Quảng cắt khoanh, ram tôm đất giòn, nem lụi Huế, tré Bình Định, chả bò Đà Nẵng, dưa món, bánh thuẫn và dưa hấu"],
  "Miền Bắc":["banner-mam-bac",1920,800,"Mâm cỗ Tết miền Bắc bày trên bàn gỗ, bên bình đào hồng tươi sứ xanh trắng và lồng đèn đỏ: bát canh bóng thả ngay giữa mâm, bánh chưng lá dong xanh, thịt đông dưa hành, nem rán vàng giòn, gà luộc lá chanh, xôi gấc đỏ, giò lụa chả quế, canh măng khô và mứt sen"]
 };
@@ -9970,14 +10331,23 @@ function catFloatMenu(){
    không nhấp nháy bật tắt theo từng nấc chuột. */
 function syncCatFloat(){
   var bar=document.querySelector(".cat-float"), zone=document.getElementById("prodZone");
-  if(!bar || !zone) return;
+  if(!bar || !zone){ document.documentElement.classList.remove("cat-on"); return; }
+  /* chiều cao thật của thanh nhóm hàng ghi vào --cat-h để thanh tìm
+     kiếm dính ngay dưới nó, kể cả khi thanh phải vuốt ngang và cao
+     thêm một hàng cuộn trên điện thoại */
+  if(bar.offsetHeight)
+    document.documentElement.style.setProperty("--cat-h", bar.offsetHeight+"px");
   var head=document.querySelector("header"), hh=head?head.offsetHeight:118;
   var r=zone.getBoundingClientRect(), vh=window.innerHeight;
   var on=bar.classList.contains("show");
   /* đang hiện thì nới ngưỡng, đang tắt thì chờ món vào màn hình rõ hơn */
   var vao = r.top  <= vh-(on?40:90);        /* món đầu đã lọt vào màn hình */
   var con = r.bottom >= hh+(on?72:112);    /* dưới thanh vẫn còn món */
-  bar.classList.toggle("show", vao && con && window.scrollY>(on?8:24));
+  var show = vao && con && window.scrollY>(on?8:24);
+  bar.classList.toggle("show", show);
+  /* thanh tìm kiếm neo theo thanh nhóm hàng: nhóm hàng hiện thì nó
+     đứng dưới nhóm hàng, nhóm hàng tắt thì nó trượt lên sát menu */
+  document.documentElement.classList.toggle("cat-on", show);
   updateCatHint(bar);
 }
 /* Mũi tên ở mép phải thanh nổi chỉ hiện khi thanh đang hiện, màn hẹp tới
@@ -10292,6 +10662,20 @@ document.addEventListener("keydown", function(e){
   if(e.key!=="Enter" && e.key!==" ") return;
   var t=e.target;
   if(e.key==="Enter" && t.getAttribute && t.getAttribute("data-enter")==="home-search"){ homeSearch(t.value); return; }
+  /* Enter trong ô tìm kiếm của tấm menu: khép tấm, cất bàn phím và
+     đưa lưới món đã lọc lên đầu tầm mắt. */
+  if(e.key==="Enter" && t.getAttribute && t.getAttribute("data-enter")==="menu-search"){
+    var panel=document.getElementById("floatMenuPanel"),
+        menuBtn=document.getElementById("floatMenuBtn");
+    if(panel) panel.classList.remove("open");
+    if(menuBtn) menuBtn.setAttribute("aria-expanded","false");
+    t.blur();
+    var res=document.getElementById("shopResults"),
+        head=document.querySelector("header");
+    if(res) jumpTo(res.getBoundingClientRect().top+window.scrollY
+      -(head?head.offsetHeight:118)-64);
+    return;
+  }
   /* Thẻ món, thẻ mâm và ảnh giới thiệu là thẻ bấm được bằng bàn phím:
      chỉ khi chính thẻ đang được chọn, để phím Enter trên nút trái tim
      bên trong vẫn là việc của trái tim. */
@@ -10301,14 +10685,38 @@ document.addEventListener("keydown", function(e){
 });
 document.addEventListener("input", function(e){
   var t=e.target, k=t.getAttribute && t.getAttribute("data-input");
-  if(k==="q" || k==="sq"){
+  if(k==="q" || k==="sq" || k==="msq"){
     /* chờ khách gõ xong một nhịp ngắn rồi mới lọc và vẽ lại một lần, thay
        vì vẽ lại cả trang sau từng phím gõ */
     var v=t.value;
     clearTimeout(window._searchT);
     window._searchT=setTimeout(function(){
       if(k==="q"){ state.q=v; render(true); refocus("q"); }
-      else { state.shopQ=v; state.shopShown=24; render(true); refocus("sq"); }
+      else if(k==="sq"){ state.shopQ=v; state.shopShown=24; render(true); refocus("sq"); }
+      else {
+        /* Ô tìm kiếm trong tấm menu nổi: gõ tới đâu món lọc chạy
+           theo tới đó. Chưa ở Gian bếp thì chuyển thẳng sang Gian
+           bếp và đưa lưới món lên ngay dưới tấm menu trong mờ để
+           thấy món đổi theo chữ đang gõ; đang ở Gian bếp rồi thì
+           giữ nguyên chỗ cuộn. Tấm menu nằm ngoài vùng vẽ lại nên
+           ô gõ không mất chữ, không mất con trỏ. */
+        state.shopQ=v; state.shopCat="Tất cả"; state.shopShown=24;
+        var wasShop=state.view==="shop";
+        state.view="shop"; state.param=null;
+        render(wasShop);
+        if(!wasShop){
+          var res=document.getElementById("shopResults"),
+              head=document.querySelector("header");
+          if(res) jumpTo(res.getBoundingClientRect().top+window.scrollY
+            -(head?head.offsetHeight:118)-64);
+        }
+        var panel=document.getElementById("floatMenuPanel");
+        if(panel){
+          panel.querySelectorAll("button.on").forEach(function(b){ b.classList.remove("on"); });
+          var shopBtn=panel.querySelector('button[data-view="shop"]');
+          if(shopBtn) shopBtn.classList.add("on");
+        }
+      }
     }, 170);
   }
   else if(k==="wish-name"){ state.wish.name=t.value; }
@@ -10486,22 +10894,117 @@ window.addEventListener("resize", fitNqTitles);
    khách lăn tới các món và mờ đi khi khách lăn lên đầu mục hay xuống
    hết món tới chân trang. Đo và hỏi lại cả khi xoay máy, khi phông
    tải xong và khi trang tải xong hẳn, vì mấy lúc ấy vùng món có thể
-   xê dịch mà khách chưa lăn chuột chút nào. */
+   xê dịch mà khách chưa lăn chuột chút nào. Thanh menu chính luôn
+   hiện đầy đủ trên thanh dính, không thu gọn thành nút nữa, nên
+   chiều cao đo được là chiều cao thật mọi lúc và thanh nhóm hàng
+   cùng thanh tìm kiếm luôn neo sát dưới menu. */
 (function(){
+  var head=document.querySelector("header");
   function measure(){
-    var h=document.querySelector("header");
-    if(h) document.documentElement.style.setProperty("--header-h", h.offsetHeight+"px");
+    if(head) document.documentElement.style.setProperty("--header-h", head.offsetHeight+"px");
     syncCatFloat();
   }
   var cho=false;
   window.addEventListener("scroll", function(){
     if(cho) return; cho=true;
-    requestAnimationFrame(function(){ cho=false; syncCatFloat(); });
+    requestAnimationFrame(function(){ cho=false; measure(); });
   }, {passive:true});
   measure();
   window.addEventListener("resize", measure);
   window.addEventListener("load", measure);
   if(document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+})();
+
+/* Nút Menu nổi ở mép phải chạy theo thanh trượt: vị trí dọc của nút
+   đi theo tỉ lệ đã kéo của trang — mới kéo xuống một đoạn nút nép
+   ngay dưới thanh menu dính, kéo càng sâu nút trượt càng xuống dọc
+   mép phải như con chạy trên thanh trượt, kéo ngược lên nút chạy
+   lên theo; chừa khoảng dưới cùng cho nút về đầu trang. Bấm nút thì
+   tấm menu nhỏ xổ ra ngay cạnh nút và cũng chạy theo nút nếu khách
+   vẫn kéo tiếp; chọn một mục, bấm ra ngoài hay nhấn Escape là khép.
+   Các mục dùng chung NAV và data-act="go" với menu chính nên đi
+   đúng trang, mục đang xem được đánh dấu đỏ như trên thanh menu. */
+(function(){
+  var btn=document.getElementById("floatMenuBtn"),
+      panel=document.getElementById("floatMenuPanel"),
+      head=document.querySelector("header");
+  if(!btn || !panel) return;
+  function buildPanel(){
+    panel.innerHTML = NAV.map(function(n){
+      var on = state.view===n[0] || (n[0]==="recipes"&&state.view==="dish")
+        || (n[0]==="trays"&&state.view==="tray") || (n[0]==="menu30"&&state.view==="day");
+      return '<button type="button" role="menuitem" class="'+(on?"on":"")
+        +'" data-act="go" data-view="'+n[0]+'">'+n[1]+'</button>';
+    }).join("")
+      + '<button type="button" role="menuitem" data-act="go" data-view="shop">Chợ Tết →</button>'
+      + '<button type="button" role="menuitem" class="'+(state.view==="cart"?"on":"")
+        +'" data-act="go" data-view="cart">Giỏ đi chợ</button>'
+      /* Ô tìm kiếm ngay dưới Giỏ đi chợ theo lời chủ trang: gõ tới
+         đâu món trong Gian bếp lọc chạy theo tới đó (bộ nghe "input"
+         ở trên lo việc lọc), tấm menu vẫn mở và nền trong mờ nên
+         thấy món đổi ngay bên dưới tấm. Từ khóa đang lọc được giữ
+         sẵn trong ô khi mở lại tấm. */
+      + '<label class="float-menu-search">'
+      + '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#A80D27" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>'
+      + '<input id="msq" type="search" placeholder="Tìm món…" aria-label="Tìm món trong chợ Tết"'
+      + ' value="'+esc(state.shopQ)+'" data-input="msq" data-enter="menu-search" autocomplete="off">'
+      + '</label>';
+  }
+  function place(){
+    /* Chiều cao nhìn thấy thật: bàn phím điện thoại mở lên thì vùng
+       nhìn co lại, tấm menu phải nép lên theo để ô tìm kiếm ở cuối
+       tấm không bị bàn phím che mất. */
+    var vh=window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    var doc=document.documentElement,
+        max=Math.max(0, doc.scrollHeight-window.innerHeight),
+        p=max>0 ? Math.min(1, Math.max(0, window.scrollY/max)) : 0,
+        topMin=(head?head.offsetHeight:118)+12,
+        topMax=Math.max(topMin, vh-156),
+        top=topMin+(topMax-topMin)*p;
+    btn.style.top=top+"px";
+    if(panel.classList.contains("open")){
+      panel.style.maxHeight=Math.max(220, vh-24)+"px";
+      var ph=panel.offsetHeight,
+          pTop=Math.min(Math.max(top, 8), Math.max(8, vh-ph-12));
+      panel.style.top=pTop+"px";
+    }
+  }
+  function setOpen(open){
+    if(open) buildPanel();
+    panel.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open?"true":"false");
+    place();
+  }
+  btn.addEventListener("click", function(){
+    setOpen(!panel.classList.contains("open"));
+  });
+  /* Chỉ bấm một mục mới khép tấm; bấm vào ô tìm kiếm ở cuối tấm thì
+     tấm ở lại để gõ, món lọc ngay bên dưới nền trong mờ. */
+  panel.addEventListener("click", function(e){
+    if(e.target.closest && e.target.closest("button")) setOpen(false);
+  });
+  panel.addEventListener("focusin", function(e){
+    if(e.target.id!=="msq") return;
+    /* Bàn phím vừa mở: nép tấm lên theo vùng nhìn mới và cuộn ô tìm
+       kiếm về cuối tầm mắt trong lòng tấm. */
+    requestAnimationFrame(function(){ place(); panel.scrollTop=panel.scrollHeight; });
+  });
+  document.addEventListener("click", function(e){
+    if(panel.classList.contains("open") && !panel.contains(e.target) && !btn.contains(e.target))
+      setOpen(false);
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key==="Escape") setOpen(false);
+  });
+  var cho=false;
+  window.addEventListener("scroll", function(){
+    if(cho) return; cho=true;
+    requestAnimationFrame(function(){ cho=false; place(); });
+  }, {passive:true});
+  window.addEventListener("resize", place);
+  window.addEventListener("load", place);
+  if(window.visualViewport) window.visualViewport.addEventListener("resize", place);
+  place();
 })();
 </script>
 </body>
